@@ -1,4 +1,4 @@
-The theme_setup.json file has a variety of settings that can be used to personalize a theme, this segment of the documentation will be dedicated to each setting and how they can be used and/or added to.
+The Theme Setup file has a variety of settings that can be used to personalize a theme, this segment of the documentation will be dedicated to each setting and how they can be used and/or added to.
 
 Unless specified otherwise, setting names cannot be changed.
 
@@ -151,3 +151,7 @@ All coordinates match an [x, y] format, with [0, 0] being the top left pixel in 
 > Transparency can either be true or false, and enables opacity on the provided image, if the image has it.
 >
 > In order to create more image objects, another image name will need to be chosen, similar to that of text_name from Drawn Images. From the example, in order to create another exact same image, robux_symbol would have to be changed to something else. There cannot be two duplicate names.
+  
+  
+  
+This concludes the documentation for theme_setup.json. This documentation will be updates over time as more features are added.
