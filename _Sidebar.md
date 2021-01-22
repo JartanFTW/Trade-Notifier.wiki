@@ -4,6 +4,8 @@
 
 [Table of Contents](https://github.com/JartanFTW/Trade-Notifier/wiki/Table-of-Contents)  
 # Config  
+  
+[Config Settings](https://github.com/JartanFTW/Trade-Notifier/wiki/Config-Settings)
 
 # Themes  
 
