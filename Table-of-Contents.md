@@ -4,4 +4,4 @@
 # Config
 # Themes
 [Themes](https://github.com/JartanFTW/Trade-Notifier/wiki/Themes)
-### [theme_setup.json](https://github.com/JartanFTW/Trade-Notifier/wiki/theme_setup.json)
+[theme_setup.json](https://github.com/JartanFTW/Trade-Notifier/wiki/theme_setup.json)
