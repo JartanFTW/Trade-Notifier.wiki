@@ -1,4 +1,6 @@
-The Theme Setup file has a variety of settings that can be used to personalize a theme, this segment of the documentation will be dedicated to each setting and how they can be used and/or added to.
+The Theme Setup file has a variety of settings that can be used to personalize a theme, this segment of the documentation will be dedicated to each setting and how they can be used and/or added to.  
+
+To edit a json file you can simply open it with your favorite text editor.
 
 Unless specified otherwise, setting names cannot be changed.
 
