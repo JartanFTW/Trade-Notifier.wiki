@@ -1,4 +1,4 @@
-### Welcome to the Horizon Trade Notifier documentation!
+## Welcome to the Horizon Trade Notifier documentation!
 
 Horizon is an end-user application programmed in Python with the intent to allow for as much user-customizability as possible, as easily as possible.
 
