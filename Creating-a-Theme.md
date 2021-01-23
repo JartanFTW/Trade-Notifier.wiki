@@ -124,6 +124,10 @@ All coordinates match an [x, y] format, with [0, 0] being the top left pixel in 
 > * {take_rap} = The total rap the user is receiving.
 > * {give_roli_value} = The total rolimons value that the user is trading away.
 > * {take_roli_value} = the total rolimons value the user is receiving.
+> * {give_username} = The username of the bot user.
+> * {take_username} = The username of the trade partner.
+> * {give_user_id} = The _ROBLOX_ id of the bot user.
+> * {take_user_id} = The _ROBLOX_ id of the trade partner.
 
 
 
