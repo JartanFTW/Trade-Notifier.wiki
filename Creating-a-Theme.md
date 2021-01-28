@@ -26,14 +26,14 @@ Unless specified otherwise, section names cannot be changed.
 >  
 > example:  
 >  
->     `"give": {  
+>     "give": {  
 >        "item1": {  
 >           "size": [110, 110],  
 >           "position": [250, 250],  
 >           "center_on_position": true,  
 >           "transparency": true  
 >        }  
->     }`  
+>     }  
 >  
 >  
 > **size **- The size of the item image. Can be anything desired with a minimum of [1, 1], Horizon will automatically resize it.  
