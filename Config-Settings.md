@@ -18,7 +18,7 @@ The Horizon config is intentionally minimalistic, making it as easy as possible 
 
 ### update_interval
 > How often to check for new trades.  
-> Setting this lower than 5 seconds will likely result in _ROBLOX_ rate-limiting your IP address, which will cause issues and slow down Horizon.
+> Setting this lower than 5 seconds will likely result in _ROBLOX_ rate-limiting your IP address, which will cause issues and slow down Horizon.  
 > If you have other _ROBLOX_ programs running on the same device/internet, I suggest increasing this to 15 seconds or above.
 
 ### theme_name
@@ -27,24 +27,24 @@ The Horizon config is intentionally minimalistic, making it as easy as possible 
 > The default of basic_theme is acceptable.  
 
 ### webhook_content
-> The text you want sent alongside the notification. This can be anything up to 500 (?) characters. 
-> How to get IDs: https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID
-> How to ping ping...
-> a User: <@UserID>
-> a Role: <@&RoleID>
-> everyone: @everyone
-> online users: @here
+> The text you want sent alongside the notification. This can be anything up to 500 (?) characters.  
+> How to get IDs: https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID  
+> How to ping ping...  
+> a User: <@UserID>  
+> a Role: <@&RoleID>  
+> everyone: @everyone  
+> online users: @here  
 
 ### logging_level
 > This determines how much detail about what Horizon is doing should be saved to log files. Setting this too low will create **huge** log files in log folder.  
-> Levels:
-> 10 : DEBUG
-> 20 : INFO
-> 30 : WARNING
-> 40 : ERROR
-> 50 : CRITICAL
+> Levels:  
+> 10 : DEBUG  
+> 20 : INFO  
+> 30 : WARNING  
+> 40 : ERROR  
+> 50 : CRITICAL  
 >  
-> Unless Horizon is encountering issues, the default of 30 is usually acceptable.
+> Unless Horizon is encountering issues, the default of 30 is usually acceptable.  
 
 ### testing
-> If set to True, Horizon will send a webhook notification for each of the enabled trade types.
+> If set to True, Horizon will send a webhook notification for each of the enabled trade types.  
