@@ -88,12 +88,24 @@ Unless specified otherwise, section names cannot be changed.
 > * {**take_rap**} = The total rap the user is receiving.
 > * {**give_roli_value**} = The total rolimons value that the user is trading away. If the user has add_unvalued_to_value enabled in their config, the RAP of any unvalued items will be added to this.
 > * {**take_roli_value**} = the total rolimons value the user is receiving. If the user has add_unvalued_to_value enabled in their config, the RAP of any unvalued items will be added to this.
+> * {**give_robux**} = The amount of robux the bot user is giving.  
+> * {**take_robux**} = The number of robux the trade partner is giving.  
 > * {**give_user_id**} = The _ROBLOX_ id of the bot user.
 > * {**take_user_id**} = The _ROBLOX_ id of the trade partner.
 > * {**give_user_name**} = The username of the bot user. This is (I believe) the original username of the user, not including any name changes.  
 > * {**take_user_name**} = The username of the trade partner. This is (I believe) the original username of the user, not including any name changes.  
 > * {**give_user_display_name**} = The display name of the bot user. This will likely be what most Theme makers will want instead of {_give_user_name_}.  
 > * {**take_user_display_name**} = The display name of the trade partner. This will likely be what most Theme makers will want instead of {_take_user_name_}.  
+> * {**trade_status**} = The status of the trade. It will either be Completed or Inbound (changed from Open).  
+> The keywords from this point onwards apply to item numbers 1-4, but are only listed once under itemX where X is the item number.  
+> * {**give_itemX_id**} = The ID of the individual asset. This is **not** the asset ID, this is the ID of that particular 'one', one being that asset.
+> * {**give_itemX_serial_number**} = The serial number of the item. Will be nothing if it doesn't have one.
+> * {**give_itemX_asset_id**} = The asset ID of the item. This is what you see in the url bar on the items catalog page.
+> * {**give_itemX_name**} = The name of the item.
+> * {**give_itemX_recent_average_price**} = The RAP of the item. Will be 0 if there is no item.
+> * {**give_itemX_original_price**} = The original price of the item. This will be nothing if it didn't have an original price.
+> * {**give_itemX_asset_stock**} = The original stock of the item. This will be nothing if the item didn't have an original stock.
+> * {**give_itemX_roli_value**} = The Value of the item. Will be 0 if there is no item or if the item is unvalued. If config is set to value rap items at rap, will be rap.
 
 ### drawn_images
 > **type**: dictionary  
