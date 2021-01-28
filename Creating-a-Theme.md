@@ -17,7 +17,7 @@ Unless specified otherwise, section names cannot be changed.
 >  
 > **warning**: This option is required, and without a valid entry Horizon will not function.  
 >  
-> background_image = The name and extension of the background image you want. The image must be in the same folder as theme_setup.json  
+> **background_image** = The name and extension of the background image you want. The image must be in the same folder as theme_setup.json  
 
 ## give & take
 > **type**: dictionary  
@@ -37,9 +37,9 @@ Unless specified otherwise, section names cannot be changed.
 >  
 >  
 > **size** - The size of the item image. Can be anything desired with a minimum of [1, 1], Horizon will automatically resize it.  
-> **position **- The position of the image. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
-> **center_on_position **- If set to true, the position will be the center (rounded) of the image.
-> **transparency **- If set to false, all transparency will be replaced with white.
+> **position** - The position of the image. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
+> **center_on_position** - If set to true, the position will be the center (rounded) of the image.
+> **transparency** - If set to false, all transparency will be replaced with white.
 
 ### drawn_text
 > **type**: dictionary  
@@ -71,14 +71,14 @@ Unless specified otherwise, section names cannot be changed.
 >        }
 >     }
 >
-> **text_name **- Anything you want to represent that section of the setup. This doesn't really matter- but you cannot have two named the same thing.  
-> **text **- The text that you want to be written. Keywords can be used here. See below for more details on keywords.  
-> **font_file **- The name and extension of the font you want to use. The font file must be in the same folder as theme_setup.json  
-> **font_size **- The size of the text/font you want.
-> **position **- The position of the text. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
-> **center_on_position **- If set to true, the position will be the center (rounded) of the text.
+> **text_name** - Anything you want to represent that section of the setup. This doesn't really matter- but you cannot have two named the same thing.  
+> **text** - The text that you want to be written. Keywords can be used here. See below for more details on keywords.  
+> **font_file** - The name and extension of the font you want to use. The font file must be in the same folder as theme_setup.json  
+> **font_size** - The size of the text/font you want.
+> **position** - The position of the text. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
+> **center_on_position** - If set to true, the position will be the center (rounded) of the text.
 > **rgba** - The red/green/blue/alpha code desired for the text. Alpha is how 'see-through' it is, with 0 being invisible and 255 being completely visible.
-> **stroke_rgba **- The red/green/blue/alpha code desired for the text stroke. The stroke is essentially the 'outline' of the text.
+> **stroke_rgba** - The red/green/blue/alpha code desired for the text stroke. The stroke is essentially the 'outline' of the text.
 > **stroke_width** - How many pixels wide the stroke will be.
 >
 > Note: Keywords require curly braces around them {} in order to be filled.
@@ -112,13 +112,13 @@ Unless specified otherwise, section names cannot be changed.
 >
 >     }
 >  
-> **image_name **- Anything you want to represent that section of the setup. This doesn't really matter- but you cannot have two named the same thing.
-> **file_name **- The name and extension of the image you want. The image must be in the same folder as theme_setup.json  
-> **size **- The size of the item image. Can be anything desired with a minimum of [1, 1], Horizon will automatically resize it.  
+> **image_name** - Anything you want to represent that section of the setup. This doesn't really matter- but you cannot have two named the same thing.
+> **file_name** - The name and extension of the image you want. The image must be in the same folder as theme_setup.json  
+> **size** - The size of the item image. Can be anything desired with a minimum of [1, 1], Horizon will automatically resize it.  
 > **position** - The position of the image. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
-> **center_on_position **- If set to true, the position will be the center (rounded) of the image.  
-> **transparency **- If set to false, all transparency will be replaced with white.  
+> **center_on_position** - If set to true, the position will be the center (rounded) of the image.  
+> **transparency** - If set to false, all transparency will be replaced with white.  
   
   
-This page is updated to Horizon v0.3.0-alpha
+This page is updated to **Horizon v0.3.0-alpha**
 This concludes the documentation for theme_setup.json. This documentation will be updates over time as more features are added.
