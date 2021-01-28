@@ -36,10 +36,10 @@ Unless specified otherwise, section names cannot be changed.
 >     }`  
 >  
 >  
-> size - The size of the item image. Can be anything desired with a minimum of [1, 1], Horizon will automatically resize it.  
-> position - The position of the image. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
-> center_on_position - If set to true, the position will be the center (rounded) of the image.
-> transparency - If set to false, all transparency will be replaced with white.
+> **size **- The size of the item image. Can be anything desired with a minimum of [1, 1], Horizon will automatically resize it.  
+> **position **- The position of the image. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
+> **center_on_position **- If set to true, the position will be the center (rounded) of the image.
+> **transparency **- If set to false, all transparency will be replaced with white.
 
 ### drawn_text
 > type: dictionary  
@@ -71,29 +71,29 @@ Unless specified otherwise, section names cannot be changed.
 >        }
 >     }
 >
-> text_name - Anything you want to represent that section of the setup. This doesn't really matter- but you cannot have two named the same thing.  
-> text - The text that you want to be written. Keywords can be used here. See below for more details on keywords.  
-> font_file - The name and extension of the font you want to use. The font file must be in the same folder as theme_setup.json  
-> font_size - The size of the text/font you want.
-> position - The position of the text. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
-> center_on_position - If set to true, the position will be the center (rounded) of the text.
-> rgba - The red/green/blue/alpha code desired for the text. Alpha is how 'see-through' it is, with 0 being invisible and 255 being completely visible.
-> stroke_rgba - The red/green/blue/alpha code desired for the text stroke. The stroke is essentially the 'outline' of the text.
-> stroke_width - How many pixels wide the stroke will be.
+> **text_name **- Anything you want to represent that section of the setup. This doesn't really matter- but you cannot have two named the same thing.  
+> **text **- The text that you want to be written. Keywords can be used here. See below for more details on keywords.  
+> **font_file **- The name and extension of the font you want to use. The font file must be in the same folder as theme_setup.json  
+> **font_size **- The size of the text/font you want.
+> **position **- The position of the text. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
+> **center_on_position **- If set to true, the position will be the center (rounded) of the text.
+> **rgba** - The red/green/blue/alpha code desired for the text. Alpha is how 'see-through' it is, with 0 being invisible and 255 being completely visible.
+> **stroke_rgba **- The red/green/blue/alpha code desired for the text stroke. The stroke is essentially the 'outline' of the text.
+> **stroke_width** - How many pixels wide the stroke will be.
 >
 > Note: Keywords require curly braces around them {} in order to be filled.
 >
 > On-top of all the above listed customization options, texts have magical keywords that you can input in the 'text' section that will be filled in automatically at runtime. Currently those keywords include:
-> * {give_rap} = The total rap the user is trading away.
-> * {take_rap} = The total rap the user is receiving.
-> * {give_roli_value} = The total rolimons value that the user is trading away. If the user has add_unvalued_to_value enabled in their config, the RAP of any unvalued items will be added to this.
-> * {take_roli_value} = the total rolimons value the user is receiving. If the user has add_unvalued_to_value enabled in their config, the RAP of any unvalued items will be added to this.
-> * {give_user_id} = The _ROBLOX_ id of the bot user.
-> * {take_user_id} = The _ROBLOX_ id of the trade partner.
-> * {give_user_name} = The username of the bot user. This is (I believe) the original username of the user, not including any name changes.  
-> * {take_user_name} = The username of the trade partner. This is (I believe) the original username of the user, not including any name changes.  
-> * {give_user_display_name} = The display name of the bot user. This will likely be what most Theme makers will want instead of {give_user_name}.  
-> * {take_user_display_name} = The display name of the trade partner. This will likely be what most Theme makers will want instead of {take_user_name}.  
+> * {**give_rap**} = The total rap the user is trading away.
+> * {**take_rap**} = The total rap the user is receiving.
+> * {**give_roli_value**} = The total rolimons value that the user is trading away. If the user has add_unvalued_to_value enabled in their config, the RAP of any unvalued items will be added to this.
+> * {**take_roli_value**} = the total rolimons value the user is receiving. If the user has add_unvalued_to_value enabled in their config, the RAP of any unvalued items will be added to this.
+> * {**give_user_id**} = The _ROBLOX_ id of the bot user.
+> * {**take_user_id**} = The _ROBLOX_ id of the trade partner.
+> * {**give_user_name**} = The username of the bot user. This is (I believe) the original username of the user, not including any name changes.  
+> * {**take_user_name**} = The username of the trade partner. This is (I believe) the original username of the user, not including any name changes.  
+> * {**give_user_display_name**} = The display name of the bot user. This will likely be what most Theme makers will want instead of {_give_user_name_}.  
+> * {**take_user_display_name**} = The display name of the trade partner. This will likely be what most Theme makers will want instead of {_take_user_name_}.  
 
 ### drawn_images
 > type: dictionary  
@@ -112,12 +112,12 @@ Unless specified otherwise, section names cannot be changed.
 >
 >     }
 >  
-> image_name - Anything you want to represent that section of the setup. This doesn't really matter- but you cannot have two named the same thing.
-> file_name - The name and extension of the image you want. The image must be in the same folder as theme_setup.json  
-> size - The size of the item image. Can be anything desired with a minimum of [1, 1], Horizon will automatically resize it.  
-> position - The position of the image. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
-> center_on_position - If set to true, the position will be the center (rounded) of the image.  
-> transparency - If set to false, all transparency will be replaced with white.  
+> **image_name **- Anything you want to represent that section of the setup. This doesn't really matter- but you cannot have two named the same thing.
+> **file_name **- The name and extension of the image you want. The image must be in the same folder as theme_setup.json  
+> **size **- The size of the item image. Can be anything desired with a minimum of [1, 1], Horizon will automatically resize it.  
+> **position** - The position of the image. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
+> **center_on_position **- If set to true, the position will be the center (rounded) of the image.  
+> **transparency **- If set to false, all transparency will be replaced with white.  
   
   
   
