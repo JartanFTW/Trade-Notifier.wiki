@@ -22,7 +22,7 @@ Unless specified otherwise, section names cannot be changed.
 ## give & take
 > **type**: dictionary  
 >  
-> These sections have 4 different items in each of them, but this documentation will only list one. Each item should be named "itemX" where x is a number from 1-4.  
+> These sections have 4 different items in each of them, but this documentation will only list one. Each item should be named "itemX" where x is a number from 1-4 and doesn't repeat.  
 >  
 > **example**:  
 >  
