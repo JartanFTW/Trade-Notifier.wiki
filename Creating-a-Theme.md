@@ -36,7 +36,7 @@ Unless specified otherwise, section names cannot be changed.
 >     }  
 >  
 >  
-> **size **- The size of the item image. Can be anything desired with a minimum of [1, 1], Horizon will automatically resize it.  
+> **size** - The size of the item image. Can be anything desired with a minimum of [1, 1], Horizon will automatically resize it.  
 > **position **- The position of the image. By default this is the top left corner of the image, however, if center_on_position is enabled, it will be the center position (rounded) of the image.  
 > **center_on_position **- If set to true, the position will be the center (rounded) of the image.
 > **transparency **- If set to false, all transparency will be replaced with white.
