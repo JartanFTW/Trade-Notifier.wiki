@@ -20,11 +20,11 @@ Unless specified otherwise, section names cannot be changed.
 > background_image = The name and extension of the background image you want. The image must be in the same folder as theme_setup.json  
 
 ## give & take
-> type: dictionary  
+> **type**: dictionary  
 >  
 > These sections have 4 different items in each of them, but this documentation will only list one. Each item should be named "itemX" where x is a number from 1-4.  
 >  
-> example:  
+> **example**:  
 >  
 >     "give": {  
 >        "item1": {  
@@ -42,9 +42,9 @@ Unless specified otherwise, section names cannot be changed.
 > **transparency **- If set to false, all transparency will be replaced with white.
 
 ### drawn_text
-> type: dictionary  
+> **type**: dictionary  
 >
-> example:  
+> **example**:  
 >
 >     "drawn_text": {
 >
@@ -96,9 +96,9 @@ Unless specified otherwise, section names cannot be changed.
 > * {**take_user_display_name**} = The display name of the trade partner. This will likely be what most Theme makers will want instead of {_take_user_name_}.  
 
 ### drawn_images
-> type: dictionary  
+> **type**: dictionary  
 >
-> example:  
+> **example**:  
 >
 >     "drawn_images": {
 >
@@ -120,5 +120,5 @@ Unless specified otherwise, section names cannot be changed.
 > **transparency **- If set to false, all transparency will be replaced with white.  
   
   
-  
+This page is updated to Horizon v0.3.0-alpha
 This concludes the documentation for theme_setup.json. This documentation will be updates over time as more features are added.
