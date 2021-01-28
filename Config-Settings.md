@@ -48,3 +48,7 @@ The Horizon config is intentionally minimalistic, making it as easy as possible 
 
 ### testing
 > If set to True, Horizon will send a webhook notification for each of the enabled trade types.  
+  
+  
+This page is updated to **Horizon v0.3.0-alpha**  
+This concludes the documentation for horizon_config.ini. This documentation will be updated over time as more features are added.
