@@ -11,7 +11,7 @@ The Horizon config is intentionally minimalistic, making it as easy as possible 
 ### add_unvalued_to_value
 > Not all items have rolimons values. Set this to True if you want items without a rolimon value to have their RecentAveragePrice added to the total Value counters {give_roli_value} & {take_roli_value}.
 
-## From version v0.3.0-alpha, Horizon has support for both Completed and Inbound trade notifications. Both sections have the same setting names/functions, so they will be covered just once.
+## From version v0.3.0-alpha, Horizon has support for both Completed and Inbound trade notifications. Both sections have the same setting names/functionality, so they will be covered just once.
 
 ### enabled
 > This option enables or disables notifications for the type of trade that can be seen in brackets ([]) 2 lines above. Set to True to enable, or False to disable.
