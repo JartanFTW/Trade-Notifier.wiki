@@ -97,7 +97,9 @@ Unless specified otherwise, section names cannot be changed.
 > * {**give_user_display_name**} = The display name of the bot user. This will likely be what most Theme makers will want instead of {_give_user_name_}.  
 > * {**take_user_display_name**} = The display name of the trade partner. This will likely be what most Theme makers will want instead of {_take_user_name_}.  
 > * {**trade_status**} = The status of the trade. It will either be Completed or Inbound (changed from Open).  
+>  
 > The keywords from this point onwards apply to item numbers 1-4, but are only listed once under itemX where X is the item number.  
+>  
 > * {**give_itemX_id**} = The ID of the individual asset. This is **not** the asset ID, this is the ID of that particular 'one', one being that asset.
 > * {**give_itemX_serial_number**} = The serial number of the item. Will be nothing if it doesn't have one.
 > * {**give_itemX_asset_id**} = The asset ID of the item. This is what you see in the url bar on the items catalog page.
