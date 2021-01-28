@@ -17,7 +17,7 @@ Unless specified otherwise, section names cannot be changed.
 >  
 > **warning**: This option is required, and without a valid entry Horizon will not function.  
 >  
-> This is the name of the background file you want to use. It must be in the same folder as theme_setup.json
+> background_image = The name and extension of the background image you want. The image must be in the same folder as theme_setup.json  
 
 ## give & take
 > type: dictionary  
