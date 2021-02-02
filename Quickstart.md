@@ -5,7 +5,7 @@ This is a very brief guide on how to get Horizon setup and working:
 2. Extract the folder wherever you please, open the extracted folder, and open horizon_config.ini with your choice of text editor (Notepad works)  
   
 3. Enter your discord webhook url after **webhook =**  
-For information on how to create a Discord webhook and obtain a webhook url, please visit the [Discord Support Intro to Webhooks page](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks).  
+For information on how to create a Discord webhook and obtain a webhook url, please visit the [Discord Support Intro to Webhooks page](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks). Ignore step 2 on the Intro to Webhooks page.  
   
 4. Enter your _ROBLOX _.ROBLOSECURITY cookie after **cookie =**  
 Horizon never sends your _ROBLOX _ security cookie anywhere but roblox.com  
