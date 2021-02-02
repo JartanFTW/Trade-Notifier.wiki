@@ -2,7 +2,7 @@ This is a very brief guide on how to get Horizon setup and working:
   
 1. Download the latest .zip file from the releases page: https://github.com/JartanFTW/Trade-Notifier/releases  
   
-2. Extract the folder wherever you please, open the extracted files, and open horizon_config.ini with your choice of text editor (Notepad works)  
+2. Extract the folder wherever you please, open the extracted folder, and open horizon_config.ini with your choice of text editor (Notepad works)  
   
 3. Enter your discord webhook url after **webhook =**  
 For information on how to create a Discord webhook and obtain a webhook url, please visit the [Discord Support Intro to Webhooks page](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks).  
