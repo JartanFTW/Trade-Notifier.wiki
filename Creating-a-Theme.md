@@ -134,5 +134,5 @@ Unless specified otherwise, section names cannot be changed.
 > **transparency** - If set to false, all transparency will be replaced with white.  
   
   
-This page is updated to **Horizon v0.3.0-alpha**  
+This page is updated to **Horizon v0.3.1-alpha**  
 This concludes the documentation for theme_setup.json. This documentation will be updated over time as more features are added.  
