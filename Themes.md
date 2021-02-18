@@ -1,14 +1,14 @@
 ## Themes
 
-In short, themes are the look and placement of images and text making up a trade notification.
+In short, themes are the look and placement of images and text making up a trade notification.  
 
 Currently the only supported image files are PNGs, but you can try others to see if they work.  
 
-For information on how to create a theme see [Creating a Theme](https://github.com/JartanFTW/Trade-Notifier/wiki/Creating-a-Theme).
+For information on how to create a theme see [Creating a Theme](https://github.com/JartanFTW/Trade-Notifier/wiki/Creating-a-Theme).  
 
-All theme folders should be compiled as such:
-Bold = Name must be as written
-Italics = Can have multiple.
+All theme folders should be compiled as such:  
+Bold = Name must be as written here and should not be changed  
+Italics = Can have multiple of this type of file, with different names of course.  
 
 >  **themes**- A folder that contains all themes.  
 > > theme_name - A folder with the name of the theme.  
