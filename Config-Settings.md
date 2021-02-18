@@ -2,6 +2,7 @@ The Horizon config is intentionally minimalistic, making it as easy as possible 
 
 ### cookie
 > A roblox .ROBLOSECURITY cookie must be entered here.
+> For details on how to obtain this, please see the steps provided in the [Quickstart page](https://github.com/JartanFTW/Trade-Notifier/wiki/Quickstart).
 
 ### add_unvalued_to_value
 > Not all items have rolimons values. Set this to True if you want items without a rolimon value to have their RecentAveragePrice added to the total Value counters {give_roli_value} & {take_roli_value}.
